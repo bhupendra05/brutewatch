@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "brutewatch"
+version = "0.1.0"
+description = "Offline auth.log triage — detect SSH brute-force, password spraying, and successful compromises from your logs. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
+keywords = ["security", "ssh", "brute-force", "auth-log", "soc", "blue-team", "dfir", "incident-response"]
+classifiers = ["Intended Audience :: Information Technology", "Topic :: Security", "Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+brutewatch = "brutewatch.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bhupendra05/brutewatch"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
